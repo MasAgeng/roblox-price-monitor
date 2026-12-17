@@ -25,4 +25,4 @@ jobs:
       - name: Send hourly price report
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python monitor.py
+        run: python -u monitor.py
