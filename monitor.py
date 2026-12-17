@@ -139,8 +139,9 @@ def main():
             f"**{item_name}**\n"
             f"Harga: **{formatted_price}**\n"
             f"Sumber harga: {price_type}\n"
-            f"https://www.roblox.com/catalog/{asset_id}"
+            f"<https://www.roblox.com/catalog/{asset_id}>"
         )
+
 
     message = (
         "📊 **ROBLOX PRICE REPORT**\n"
